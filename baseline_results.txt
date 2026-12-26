@@ -1,0 +1,15 @@
+Coca-Cola Disrupt – Week 1
+
+**Baseline Assessment Results**
+
+1. Python Basics – Correct
+2. Conditional Statements – Correct
+3. Logical Thinking – Correct
+4. Data Literacy – Correct
+5. Data Analysis – Correct
+
+**Total Score: 5/5**
+
+**Result:** All questions answered correctly.
+
+**Learning:** Demonstrated basic understanding of Python, logical thinking, and data concepts.
